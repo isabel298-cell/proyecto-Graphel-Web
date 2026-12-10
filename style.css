@@ -43,3 +43,80 @@ align-items: center;
 .logo span{
     color: #1293d4;
 }
+.portada{
+    height: 400px;
+    background-image: linear-gradient(rgba(36,40,43,0.45)), url(img/cabecera.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+
+}
+.portada h1{
+    font-size: 55px;
+}
+.portada p{
+    max-width: 760px;
+    width: 90%;
+    font-size: 20px;
+}
+.boletin{
+background-color: #24282b;
+color: white;
+padding: 25px 0;
+}
+.boletin .contenedor{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.boletin form{
+    display: flex;
+    gap: 6px;
+}
+.boletin h2{
+font-size: 22px;
+}
+.boletin input{
+    width: 260px;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid #cccccc;
+    font-size: 14px;
+}
+.boletin button{
+     background-color: #e8491d;
+    color: white;
+    border: none;
+    width: 0 20px;
+    height: 38px;
+    font-size: 14px;
+
+}
+.columnas{
+    padding: 30px 0 45px 0;
+}
+.columnas .contenedor{
+    display: flex;
+    gap: 40px;
+}
+.columnas article{
+    flex: 1;
+    text-align: center;
+}
+.columnas img{
+    width: 90px;
+    margin-bottom: 20px;
+}
+.columnas h2{
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+.columnas p{
+    font-size: 16px;
+}
