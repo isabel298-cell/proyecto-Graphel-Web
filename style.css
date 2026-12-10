@@ -127,3 +127,45 @@ footer{
     padding: 30px 0;
 }
 
+.principal{
+    padding: 20px 0 30px 0;
+}
+.principal .contenedor{
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+.contenido{
+    flex: 1;
+}
+.lateral{
+    width: 320px;
+    flex-shrink: 0;
+}
+.contenido h2{
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+.primer-parrafo{
+    margin-bottom: 15px;
+}
+.destacado{
+    background-color: #35424a;
+    color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+.foto{
+    display: block;
+    width: 100%;
+}
+.que-hacemos{
+    background-color: #35424a;
+    color: white;
+    padding: 30px 15px;
+}
+.que-hacemos h3{
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
